@@ -9,7 +9,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Threading.Tasks;
 
-namespace AwsConnection
+namespace AwsConnection.Services
 {
    public class User
     {
