@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "ConsoleApp2": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "MyCustomString": "Host=database-1.chyk04wu2hox.eu-north-1.rds.amazonaws.com;Database=postgres;Username=postgres;Password=doctor14232410"
+      },
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
